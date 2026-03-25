@@ -1,13 +1,30 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>fsd-lab-7</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <title>AR Box Demo</title>
+  <!-- Include A-Frame library -->
+  <script src="https://aframe.io/releases/1.4.2/aframe.min.js"></script>
+</head>
+<body>
+  <!-- A-Frame Scene -->
+  <a-scene>
+    
+    <!-- Rotating Box -->
+    <a-box 
+      id="box" 
+      position="0 0 -0.8" 
+      color="#4CC3D9" 
+      scale="0.3 0.3 0.3"
+      animation="property: rotation; to: 0 360 0; loop: true; dur: 4000">
+    </a-box>
+
+    <!-- Ground for reference (optional) -->
+    <a-plane position="0 -0.5 -1" rotation="-90 0 0" width="4" height="4" color="#7BC8A4"></a-plane>
+
+    <!-- Camera -->
+    <a-entity camera look-controls position="0 1.6 0"></a-entity>
+
+  </a-scene>
+</body>
 </html>
